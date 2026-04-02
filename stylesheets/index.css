@@ -1,0 +1,47 @@
+/* CSS reset*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
+}
+
+/* General */
+
+body {
+    background-color: rgb(17, 15, 15);
+}
+
+
+/* Utils */
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+
+#main-title {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.lampadina-container {
+    max-height: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+#interruttore-luce {
+    width: 150px;
+    background-color: rgb(189, 137, 237);
+    padding: 10px 20px;
+    border-radius: 15px;
+    border-style: none;
+}
